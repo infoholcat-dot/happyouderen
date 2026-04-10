@@ -37,19 +37,18 @@ export default function Benefits({ dict }: Props) {
         </div>
 
         {/* CTA strip */}
-        <div className="mt-16 bg-gradient-to-r from-orange-500 to-amber-500 rounded-3xl p-8 md:p-12 text-center text-white">
-          <h3 className="text-2xl md:text-3xl font-bold mb-4">
-            Klaar om uw bewoners te verrassen?
+        <div className="mt-16 bg-orange-500 rounded-3xl p-8 md:p-12 text-center text-white">
+          <h3 className="text-2xl md:text-3xl font-bold mb-3">
+            Gewoon even kennismaken?
           </h3>
           <p className="text-orange-100 mb-8 text-lg">
-            Plan vandaag nog een vrijblijvend gesprek.
+            Stuur een berichtje en we bellen u terug. Geen verplichtingen.
           </p>
           <a
             href="#contact"
             className="inline-flex items-center gap-2 bg-white text-orange-600 hover:bg-orange-50 font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
           >
-            <span>✉️</span>
-            Neem contact op
+            Stuur een berichtje
           </a>
         </div>
       </div>

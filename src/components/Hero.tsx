@@ -67,19 +67,10 @@ export default function Hero({ dict }: Props) {
           </a>
         </div>
 
-        {/* Social proof / stats */}
-        <div className="mt-16 flex flex-col sm:flex-row gap-8 justify-center items-center">
-          {[
-            { value: '100%', label: 'Bewoners blij' },
-            { value: '🎵', label: 'Live muziek' },
-            { value: '24u', label: 'Reactietijd' },
-          ].map((stat, i) => (
-            <div key={i} className="text-center">
-              <div className="text-3xl font-bold text-orange-500">{stat.value}</div>
-              <div className="text-stone-500 text-sm mt-1">{stat.label}</div>
-            </div>
-          ))}
-        </div>
+        {/* Simple trust line */}
+        <p className="mt-12 text-stone-400 text-sm">
+          📍 Woonzorgcentra in Wageningen, Ede, Veenendaal en omgeving
+        </p>
       </div>
 
       {/* Scroll indicator */}

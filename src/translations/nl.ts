@@ -11,107 +11,107 @@ export const nl = {
   },
 
   hero: {
-    badge: 'Muziek voor woonzorgcentra',
-    title: 'Muziek die raakt.',
-    titleAccent: 'Herinneringen die leven.',
+    badge: 'Voor woonzorgcentra in de regio Wageningen',
+    title: 'Een middag vol muziek.',
+    titleAccent: 'Herinneringen en gelach.',
     subtitle:
-      'Professionele muzikale optredens die bewoners verbinden, inspireren en gelukkig maken — in woonzorgcentra in de regio Wageningen.',
-    cta: 'Plan een optreden',
-    ctaSecondary: 'Meer informatie',
+      'Wij organiseren live muziekoptredens voor woonzorgcentra. Interactief, gezellig, en speciaal voor mensen die van muziek houden.',
+    cta: 'Vraag een optreden aan',
+    ctaSecondary: 'Wat doen wij precies?',
   },
 
   // ============================================================
   // ✏️ BEWERK DEZE SECTIE — Pas hieronder uw dienstbeschrijving aan
   // ============================================================
   services: {
-    badge: 'Ons aanbod',
-    title: 'Muzikale optredens vol warmte',
+    badge: 'Wat wij doen',
+    title: 'Niet zomaar een optreden',
     description:
-      'Wij brengen professionele artiesten naar uw woonzorgcentrum voor een unieke muzikale belevenis. De optredens zijn speciaal ontworpen voor ouderen: interactief, gezellig en emotioneel verbindend. Met muziek uit de jaren 60, 70 en 80 wekken we mooie herinneringen en creëren we een warm, feestelijk moment voor uw bewoners.',
+      'HappyOuderen organiseert live muziekoptredens voor woonzorgcentra in de regio Wageningen. De artiest zingt, lacht en danst mee met uw bewoners — het wordt een middag die lang bijblijft.',
     items: [
       {
         icon: '🎵',
-        title: 'Live muziek',
+        title: 'Muziek die ze kennen',
         // ✏️ Pas deze tekst aan naar uw eigen beschrijving
         description:
-          'Sfeervolle live optredens met muziek uit de jaren 60, 70 en 80 — de jaren die uw bewoners koesteren.',
+          'Muziek uit de jaren 50, 60 en 70 — van bekende schlagers tot Nederlandse klassiekers. Nummers die bewoners kennen en graag meezingen.',
       },
       {
         icon: '🤝',
-        title: 'Interactie & participatie',
+        title: 'Echt contact',
         // ✏️ Pas deze tekst aan naar uw eigen beschrijving
         description:
-          'De artiest nodigt bewoners uit om mee te zingen, te klappen en te bewegen. Actieve deelname staat centraal.',
+          'De artiest stapt het publiek in, zingt samen met bewoners en maakt persoonlijk contact. Geen podiumshow, maar echt samenzijn.',
       },
       {
         icon: '😊',
-        title: 'Welzijn & beleving',
+        title: 'De rest van de dag anders',
         // ✏️ Pas deze tekst aan naar uw eigen beschrijving
         description:
-          'Muziek stimuleert herinneringen, vermindert stress en verbetert de stemming — wetenschappelijk bewezen.',
+          'Een vertrouwd liedje haalt soms meer op dan een heel gesprek. Bewoners worden vrolijker — en dat merkt u de rest van de dag.',
       },
     ],
   },
   // ============================================================
 
   howItWorks: {
-    badge: 'Eenvoudig te plannen',
+    badge: 'Zo simpel is het',
     title: 'Zo werkt het',
     steps: [
       {
         number: '01',
-        title: 'Neem contact op',
+        title: 'Stuur een berichtje',
         description:
-          'Stuur ons een bericht via het contactformulier of per e-mail. We reageren binnen 24 uur.',
+          'Vul het formulier in of stuur een mailtje. We reageren snel — meestal dezelfde dag nog.',
       },
       {
         number: '02',
-        title: 'We plannen samen',
+        title: 'Korte kennismaking',
         description:
-          'We bespreken uw wensen, een geschikte datum en het programma voor uw bewoners.',
+          'We bellen even om de datum, het programma en de groep door te nemen. Dat duurt hooguit 10 minuten.',
       },
       {
         number: '03',
-        title: 'Geniet van het optreden',
+        title: 'Wij komen naar u toe',
         description:
-          'De artiest komt naar uw locatie en verzorgt een onvergetelijke muzikale middag.',
+          'U hoeft niets voor te bereiden. De artiest komt naar uw locatie en wij regelen de rest.',
       },
     ],
   },
 
   benefits: {
-    badge: 'Waarom HappyOuderen',
-    title: 'Voordelen voor uw woonzorgcentrum',
+    badge: 'Waarom het werkt',
+    title: 'Wat u ervan merkt',
     items: [
       {
         icon: '🌟',
-        title: 'Verbeterde sfeer',
-        description: 'Een optreden brengt leven en energie in het centrum.',
+        title: 'Andere sfeer in de zaal',
+        description: 'Bewoners die normaal weinig zeggen, zingen opeens mee.',
       },
       {
-        icon: '🧠',
-        title: 'Cognitieve stimulatie',
-        description: 'Muziek activeert herinneringen en stimuleert de geest.',
+        icon: '🎶',
+        title: 'Oude herinneringen komen terug',
+        description: 'Een vertrouwd liedje roept verhalen op die al jaren verborgen lagen.',
       },
       {
         icon: '💃',
-        title: 'Sociale verbinding',
-        description: 'Bewoners beleven samen een bijzonder moment.',
+        title: 'Iedereen doet mee',
+        description: 'Meezingen, klappen, wiegen — ook bewoners die minder mobiel zijn.',
       },
       {
         icon: '📋',
-        title: 'Volledig georganiseerd',
-        description: 'Wij regelen alles — u hoeft niets te doen.',
+        title: 'U hoeft niets te doen',
+        description: 'Wij regelen alles. U geeft alleen de datum en de locatie door.',
       },
       {
         icon: '💰',
-        title: 'Transparante prijzen',
-        description: 'Eerlijk geprijsd, geen verborgen kosten.',
+        title: 'Duidelijke prijs',
+        description: 'Geen verrassingen achteraf. U weet vooraf precies wat het kost.',
       },
       {
-        icon: '🎯',
-        title: 'Op maat',
-        description: 'Het programma wordt afgestemd op uw bewoners en wensen.',
+        icon: '📍',
+        title: 'Lokaal en persoonlijk',
+        description: 'Wij zijn gebaseerd in de regio Wageningen en kennen de omgeving.',
       },
     ],
   },
@@ -126,17 +126,17 @@ export const nl = {
   },
 
   contact: {
-    badge: 'Interesse?',
-    title: 'Neem contact op',
+    badge: 'Gewoon even kennismaken',
+    title: 'Stuur een berichtje',
     subtitle:
-      'Wilt u een optreden plannen of heeft u vragen? Wij horen graag van u!',
-    directContact: 'Of neem direct contact op:',
+      'Geen verplichtingen. Gewoon even kennismaken en kijken of het iets voor uw centrum is.',
+    directContact: 'Of mail rechtstreeks naar:',
     email: 'info@happyouderen.nl',
     trustItems: [
-      { icon: '⚡', text: 'Reactie binnen 24 uur' },
-      { icon: '🤝', text: 'Vrijblijvend gesprek' },
+      { icon: '⚡', text: 'Reactie dezelfde dag' },
+      { icon: '🤝', text: 'Geen verplichtingen' },
       { icon: '📍', text: 'Regio Wageningen' },
-      { icon: '✅', text: 'Volledig georganiseerd' },
+      { icon: '✅', text: 'Wij regelen alles' },
     ],
     form: {
       name: 'Naam',

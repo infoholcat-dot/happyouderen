@@ -7,6 +7,8 @@ export const nl = {
     service: 'Dienst',
     howItWorks: 'Hoe het werkt',
     benefits: 'Voordelen',
+    artist: 'De artiest',
+    pricing: 'Tarieven',
     contact: 'Contact',
   },
 
@@ -124,6 +126,59 @@ export const nl = {
     placeholder: 'Video demonstratie',
     placeholderSub: 'Binnenkort beschikbaar',
   },
+
+  // ============================================================
+  // ✏️ ARTIEST — Vul hier de gegevens van de artiest in
+  // ============================================================
+  artist: {
+    badge: 'Wie komt er langs',
+    title: 'De artiest',
+    // ✏️ Verander dit naar de naam van de artiest
+    name: 'Naam artiest',
+    // ✏️ Korte beschrijving van de artiest (2-3 zinnen)
+    bio: 'Hier komt een korte beschrijving van de artiest. Wie is hij/zij, wat maakt hem/haar bijzonder, en waarom werkt hij/zij zo goed met ouderen?',
+    // ✏️ Pas deze punten aan naar de kwaliteiten van de artiest
+    highlights: [
+      'Jarenlange ervaring met optredens in woonzorgcentra',
+      'Repertoire van bekende schlagers en Nederlandse klassiekers',
+      'Warm en persoonlijk contact met het publiek',
+    ],
+    photoAlt: 'Foto van de artiest',
+    // Tijdelijke afbeelding — vervang door echte foto later
+    photoPlaceholder: true,
+  },
+  // ============================================================
+
+  // ============================================================
+  // ✏️ TARIEVEN — Vul hier de prijzen in
+  // ============================================================
+  pricing: {
+    badge: 'Duidelijke tarieven',
+    title: 'Wat kost het?',
+    description: 'Geen verborgen kosten. U weet vooraf precies wat u betaalt.',
+    note: 'Prijzen zijn inclusief reiskosten binnen de regio Wageningen.',
+    ctaText: 'Vraag een offerte aan',
+    packages: [
+      {
+        // ✏️ Naam van het pakket
+        name: 'Standaard optreden',
+        // ✏️ Duur van het optreden
+        duration: '± 1 uur',
+        // ✏️ Prijs (bijv. '€ 91,–' of 'Op aanvraag')
+        price: 'Op aanvraag',
+        priceNote: 'per optreden',
+        // ✏️ Wat is er inbegrepen?
+        includes: [
+          'Live muziek met bekende nummers',
+          'Interactie met bewoners',
+          'Geen voorbereiding nodig van uw kant',
+          'Reiskosten inbegrepen (regio Wageningen)',
+        ],
+        highlighted: false,
+      },
+    ],
+  },
+  // ============================================================
 
   contact: {
     badge: 'Gewoon even kennismaken',

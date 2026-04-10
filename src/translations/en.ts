@@ -7,6 +7,8 @@ export const en = {
     service: 'Service',
     howItWorks: 'How it works',
     benefits: 'Benefits',
+    artist: 'The artist',
+    pricing: 'Pricing',
     contact: 'Contact',
   },
 
@@ -123,6 +125,43 @@ export const en = {
       'See how our artists connect with residents and create an unforgettable atmosphere.',
     placeholder: 'Video demonstration',
     placeholderSub: 'Coming soon',
+  },
+
+  artist: {
+    badge: 'Who comes to visit',
+    title: 'The artist',
+    name: 'Artist name',
+    bio: 'A short description of the artist goes here. Who are they, what makes them special, and why do they connect so well with elderly residents?',
+    highlights: [
+      'Years of experience performing in care homes',
+      'Repertoire of well-known classics and sing-along favourites',
+      'Warm and personal contact with the audience',
+    ],
+    photoAlt: 'Photo of the artist',
+    photoPlaceholder: true,
+  },
+
+  pricing: {
+    badge: 'Clear pricing',
+    title: 'What does it cost?',
+    description: 'No hidden costs. You know exactly what you pay upfront.',
+    note: 'Prices include travel costs within the Wageningen region.',
+    ctaText: 'Request a quote',
+    packages: [
+      {
+        name: 'Standard performance',
+        duration: '± 1 hour',
+        price: 'On request',
+        priceNote: 'per performance',
+        includes: [
+          'Live music with well-known songs',
+          'Interaction with residents',
+          'No preparation needed on your part',
+          'Travel costs included (Wageningen region)',
+        ],
+        highlighted: false,
+      },
+    ],
   },
 
   contact: {

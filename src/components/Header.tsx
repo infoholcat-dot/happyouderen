@@ -23,7 +23,8 @@ export default function Header({ dict, lang }: Props) {
   const navLinks = [
     { href: '#service', label: dict.nav.service },
     { href: '#how-it-works', label: dict.nav.howItWorks },
-    { href: '#benefits', label: dict.nav.benefits },
+    { href: '#artist', label: dict.nav.artist },
+    { href: '#pricing', label: dict.nav.pricing },
     { href: '#contact', label: dict.nav.contact },
   ]
 
